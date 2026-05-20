@@ -1,0 +1,33 @@
+<div>
+
+  <h1>Estados Angular</h1>
+
+  <button
+  (click)="estado == 'exito' ? borrar() : cargar()"
+  [disabled]="estado == 'cargando'">
+
+    {{ estado == 'exito' ? 'Borrar' : 'Cargar' }}
+
+  </button>
+
+  <p *ngIf="estado == 'pendiente'">
+    No hay datos
+  </p>
+
+  <p *ngIf="estado == 'cargando'">
+    Cargando...
+  </p>
+
+  <div *ngIf="estado == 'exito'">
+
+    <h2>Datos cargados</h2>
+
+    <div *ngFor="let dato of datos">
+
+      {{ dato }}
+
+    </div>
+
+  </div>
+
+</div>

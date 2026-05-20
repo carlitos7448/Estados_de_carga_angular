@@ -1,0 +1,51 @@
+body{
+    margin: 0;
+}
+
+div{
+    text-align: center;
+}
+
+h1{
+    color: white;
+    font-size: 40px;
+}
+
+button{
+    padding: 15px;
+    width: 200px;
+    border: none;
+    border-radius: 10px;
+    background-color: #00bcd4;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+p{
+    color: black;
+    font-size: 25px;
+}
+
+h2{
+    color: #00ff88;
+}
+
+
+
+div{
+    margin-top: 30px;
+}
+
+div div{
+    background-color: white;
+    margin: 15px auto;
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 20px;
+}
